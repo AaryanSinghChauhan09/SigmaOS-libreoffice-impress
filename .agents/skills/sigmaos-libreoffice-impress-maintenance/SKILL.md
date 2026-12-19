@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libreoffice-impress-maintenance
-description: Maintain SigmaOS-libreoffice-impress (system): LibreOffice Impress presentation integration for SigmaOS
+description: "Maintain SigmaOS-libreoffice-impress (system): LibreOffice Impress presentation integration for SigmaOS"
 ---
 
 # SigmaOS-libreoffice-impress Maintenance & Parity Skill
